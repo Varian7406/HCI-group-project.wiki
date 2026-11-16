@@ -18,10 +18,10 @@ Everything runs on screen. No real headset, machine or live AI is used.
 
 | Role | Member |
 |---|---|
-| Project Manager | Belal |
+| Project Manager | Georgi |
 | Research Lead | Rafay |
 | Design Lead | Ibrahim |
-| Implementation Lead | Georgi |
+| Implementation Lead | Belal |
 | Evaluation Lead | Tongheng |
 | Documentation Lead | Arda |
 
