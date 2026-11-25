@@ -1,6 +1,6 @@
 # Contributions
 
-What each member has done, with evidence. Newest first. Please check your rows and add anything missing.
+What each member has done, with evidence. Newest first.
 
 | Date | Member | What was done | Evidence |
 |---|---|---|---|
@@ -27,4 +27,4 @@ What each member has done, with evidence. Newest first. Please check your rows a
 | 3–4 Nov | Ibrahim | Draft scaffold, organised roles | group chat |
 | 25 Oct | Rafay | Presentation 1 slide deck (PowerPoint) | SharePoint link in group chat |
 
-*Belal, Rafay: please add anything else you have done (slides, front end, research) since it is not in the repository.*
+*Work done outside the repository (slides, research, testing) may be missing. Everyone, feel free to add your own rows.*
