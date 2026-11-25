@@ -25,5 +25,6 @@ What each member has done, with evidence. Newest first. Please check your rows a
 | 9 Nov | Belal | Presentation 2 slide deck | Google Slides |
 | 7–8 Nov | Georgi | User survey (3 responses) | Google Form |
 | 3–4 Nov | Ibrahim | Draft scaffold, organised roles | group chat |
+| 25 Oct | Rafay | Presentation 1 slide deck (PowerPoint) | SharePoint link in group chat |
 
-*Belal, Rafay: please add your work (slides, front end, research) since it is not in the repository.*
+*Belal, Rafay: please add anything else you have done (slides, front end, research) since it is not in the repository.*
