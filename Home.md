@@ -29,6 +29,7 @@ Everything runs on screen. No real headset, machine or live AI is used.
 
 - [[Weekly Log]] – what was done each week, by whom, problems and decisions
 - [[Contributions]] – what each member has done, with commits and other evidence
+- [[Survey Results]] – results and findings from our user surveys
 - [[Project Plan]] – milestones, deadlines
 - [[AI Use]] – which AI tools were used
 
