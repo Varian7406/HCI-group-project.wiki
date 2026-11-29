@@ -1,6 +1,41 @@
 # Contributions
 
-What each member has done, with evidence. Newest first.
+What each member has done. A summary by member first, then the full list with evidence (newest first).
+
+## Summary by member
+
+**Georgi – Project Manager**
+- Created and ran the first survey
+- Web server replacing Tkinter, 3D PC model and procedure generator, temperature gauge, fail condition, welcome page with condition selection
+- Conditions, participant code, offline loading, GPU and fan tasks, bolt functionality, data stored after each try
+- Merged prototype v4.5 into main
+
+**Rafay – Research Lead**
+- Created the second survey "PC Servicing Simulator" (62 responses)
+- Presentation 1 slide deck
+
+**Ibrahim – Design Lead**
+- Draft scaffold and merge of the two drafts, organised roles
+- First web version, full prototype (RAM, GPU, fan), v2 realistic PC scene, v4.5 with one-command setup and guest mode
+- README with AI disclosure; contributing guidelines, code of conduct, licence, security policy, issue templates
+- Cleaned the second survey's responses and locked the form
+
+**Belal – Implementation Lead**
+- Presentation 2 and Presentation 3 slide decks
+- Short intro script and intro voiceover for the prototype
+
+**Tongheng – Evaluation Lead**
+- Survey results slide and speaker notes for Presentation 2
+- Tested the web app on different branches and reported a bug
+
+**Arda – Documentation Lead**
+- Analysis and written report of the first survey
+- Analysis of the second survey (59 valid responses): written report and text for the Presentation 3 slides
+- Background research on existing studies for Presentation 2 (slide 4)
+- Research on existing PC repair simulators and guides
+- Created and maintains the wiki: Home, Weekly Log, Contributions and Survey Results pages
+
+## Full list
 
 | Date | Member | What was done | Evidence |
 |---|---|---|---|
@@ -30,11 +65,11 @@ What each member has done, with evidence. Newest first.
 | 16 Nov | Tongheng | Survey results slide and speaker notes for Presentation 2 | Slides |
 | 16 Nov | Georgi | FastAPI download note in README | commit `5c777f6` |
 | 15 Nov | Georgi | Web server and web accessibility, Tkinter removed | commits `7434cf0`, `a3f093c` |
-| 12 Nov | Arda | Survey results report | PDF in group chat |
+| 12 Nov | Arda | Analysis and written report of the first survey (3 responses) | Survey Results PDF in group chat |
 | 11 Nov | Ibrahim | README with project info and AI disclosure | commit `9eeb308` |
 | 10–11 Nov | Ibrahim | Initial code and merge of the two drafts | commits `bdee8fd`, `b78e58d` |
 | 9 Nov | Belal | Presentation 2 slide deck | Google Slides |
-| 7–8 Nov | Georgi | User survey (3 responses) | Google Form |
+| 7–8 Nov | Georgi | Created and ran the first survey (3 responses) | Google Form |
 | 3–4 Nov | Ibrahim | Draft scaffold, organised roles | group chat |
 | 25 Oct | Rafay | Presentation 1 slide deck (PowerPoint) | SharePoint link in group chat |
 
