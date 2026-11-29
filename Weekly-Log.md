@@ -17,11 +17,11 @@ One entry per week, newest first. Updated from the repository and the group chat
 **Done and by whom**
 - Second survey "PC Servicing Simulator" created and shared, 62 responses (Rafay)
 - Survey responses cleaned and form locked (Ibrahim)
-- Survey analysis: 59 valid responses, key findings and slide text, see [[Survey Results]] (Arda)
+- Survey analysis: 59 valid responses, written report with key findings and text for 2 slides; wiki updated and Survey Results page added, see [[Survey Results]] (Arda)
 - Prototype v4.5: one-command setup (make setup / make run), guest mode, clearer onboarding, 33 pytest + 18 vitest tests passing (Ibrahim, merged into `main` by Georgi)
 - Repository docs: contributing guidelines, code of conduct, GPL v3 licence, security policy, issue templates (Ibrahim)
 - Conditions, offline loading, participant code, GPU and fan tasks, bolt functionality, data stored after each try, more detailed 3D PC model and environment (Georgi, branch `GeorgiEdit`)
-- Voice guide for the prototype intro (short script, ElevenLabs voice) and Presentation 3 slide deck (Belal)
+- Short intro script and intro voiceover for the prototype (ElevenLabs), Presentation 3 slide deck (Belal)
 - v2 of the PC scene and welcome page with condition selection (Ibrahim, Georgi)
 - Web app tested on different branches, "connecting" bug found and fixed (Tongheng, Georgi)
 - Research on existing PC repair simulators and guides; wiki Weekly Log and Contributions pages (Arda)
