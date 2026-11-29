@@ -4,6 +4,16 @@ What each member has done, with evidence. Newest first.
 
 | Date | Member | What was done | Evidence |
 |---|---|---|---|
+| 29 Nov | Ibrahim | Prototype v4.5: one-command setup, guest mode, clearer onboarding, tests | commit `8e596dd` (`Working-PC-prototype`) |
+| 29 Nov | Ibrahim | Repository docs: contributing guidelines, code of conduct, GPL v3 licence, security policy, issue templates | commits `3bfa1ad` to `6b7b10a` (`main`) |
+| 29 Nov | Georgi | Merged prototype v4.5 into main | commit `6c128d3` |
+| 29 Nov | Georgi | More detailed PC model and environment, bolt functionality, data stored after each try, requirements fixes | commits `51961fa`, `f7e9e13`, `b882285`, `e72f047`, `10b01ae` (`GeorgiEdit`) |
+| 29 Nov | Arda | Analysis of the second survey (59 valid responses) with key findings and slide text | [[Survey Results]], PDF in group chat |
+| 28 Nov | Georgi | Pins on the PC, bigger and more detailed model | commit `f71d6b3` (`GeorgiEdit`) |
+| 28 Nov | Belal | Intro voice script and voice guide (ElevenLabs), Presentation 3 slide deck | group chat |
+| 28 Nov | Ibrahim | Cleaned survey responses and locked the form | group chat |
+| 26 Nov | Georgi | Conditions, offline loading, participant code, GPU and fan tasks | commits `d1a29a9`, `001685f` (`GeorgiEdit`) |
+| 25 Nov | Rafay | Created the second survey "PC Servicing Simulator" (62 responses) | Google Form |
 | 24 Nov | Ibrahim | v2: PC scene rebuilt as a realistic simulation, thumbscrews and latches as separate steps, removal animations | commit `1027a3a` (`Working-PC-prototype`) |
 | 24 Nov | Georgi | Welcome page with condition selection | commit `aa3d075` (`GeorgiEdit`) |
 | 24 Nov | Arda | Wiki: Weekly Log and Contributions pages, updated from the repository | this wiki |
