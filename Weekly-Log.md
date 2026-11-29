@@ -4,25 +4,37 @@ One entry per week, newest first. Updated from the repository and the group chat
 
 ---
 
+## Week of 30 November
+
+**Planned**
+- Presentation 3 on Tue 1 Dec: survey results (2–3 slides), 3-minute live demo of the prototype, next steps
+- Rehearsal at uni before the presentation
+
+---
+
 ## Week of 23 November
 
 **Done and by whom**
-- v2 of the PC scene: redrawn as a realistic workstation, side panel with 4 thumbscrews as separate steps, step-by-step clips and PCIe latch, removal animations (Ibrahim, branch `Working-PC-prototype`)
-- Welcome page where the condition (A/B/C) is chosen before starting (Georgi, branch `GeorgiEdit`)
-- Temperature gauge as the secondary task, expanded 3D model, fail condition (Georgi)
-- Web app tested on different branches; Georgi's branch was stuck on "connecting" and was fixed (Tongheng, Georgi)
-- Research on existing PC repair simulators and guides shared with the group (Arda)
-- Wiki updated from the repository: Weekly Log and Contributions pages (Arda)
-- Group meeting after the lecture on 23 Nov
+- Second survey "PC Servicing Simulator" created and shared, 62 responses (Rafay)
+- Survey responses cleaned and form locked (Ibrahim)
+- Survey analysis: 59 valid responses, key findings and slide text, see [[Survey Results]] (Arda)
+- Prototype v4.5: one-command setup (make setup / make run), guest mode, clearer onboarding, 33 pytest + 18 vitest tests passing (Ibrahim, merged into `main` by Georgi)
+- Repository docs: contributing guidelines, code of conduct, GPL v3 licence, security policy, issue templates (Ibrahim)
+- Conditions, offline loading, participant code, GPU and fan tasks, bolt functionality, data stored after each try, more detailed 3D PC model and environment (Georgi, branch `GeorgiEdit`)
+- Voice guide for the prototype intro (short script, ElevenLabs voice) and Presentation 3 slide deck (Belal)
+- v2 of the PC scene and welcome page with condition selection (Ibrahim, Georgi)
+- Web app tested on different branches, "connecting" bug found and fixed (Tongheng, Georgi)
+- Research on existing PC repair simulators and guides; wiki Weekly Log and Contributions pages (Arda)
 
 **Decisions**
-- Each member works on their own fork/branch and we combine what works
-- Same experiment engine underneath (project11.controller) for all versions
+- `main` now holds the working prototype (v4.5); members keep experimenting on their own branches
+- The intro voice must be very short (about 5 seconds) so users can quickly pick a procedure and condition
+- Hazard warnings should be big, above the instructions and not too frequent (from survey answers)
 
 **Next actions**
-- Merge the best parts of `Working-PC-prototype` and `GeorgiEdit`
-- Pilot test the prototype with a few people and write a short report on what to improve
-- Working demo for Presentation 3 (slides due Mon 30 Nov, presentation Tue 1 Dec)
+- Merge the best parts of `GeorgiEdit` into `main`
+- Pilot test the prototype with a few people
+- Everyone able to explain the prototype and the 3 conditions for Presentation 3
 
 ---
 
