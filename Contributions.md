@@ -19,14 +19,17 @@ What each member has done. A summary by member first, then the full list with ev
 - First web version, full prototype (RAM, GPU, fan), v2 realistic PC scene, v4.5 with one-command setup and guest mode
 - README with AI disclosure; contributing guidelines, code of conduct, licence, security policy, issue templates
 - Cleaned the second survey's responses and locked the form
+- Speaker notes for Presentation 3, with possible questions and answers
 
 **Belal – Implementation Lead**
 - Presentation 2 and Presentation 3 slide decks
 - Short intro script and intro voiceover for the prototype
+- Screenshots of both prototypes for the Presentation 3 slides
 
 **Tongheng – Evaluation Lead**
 - Survey results slide and speaker notes for Presentation 2
 - Tested the web app on different branches and reported a bug
+- Shared presentation notes; looking into merging the forks and mobile support
 
 **Arda – Documentation Lead**
 - Analysis and written report of the first survey
@@ -39,6 +42,10 @@ What each member has done. A summary by member first, then the full list with ev
 
 | Date | Member | What was done | Evidence |
 |---|---|---|---|
+| 30 Nov | Ibrahim | Speaker notes for all Presentation 3 slides, with possible questions and answers | Google Slides |
+| 30 Nov | Belal | Screenshots of both prototypes added to the Presentation 3 slides | Google Slides |
+| 30 Nov | Tongheng | Shared notes for the presentation; looking into merging the forks and mobile support | group chat |
+| 30 Nov | Arda | Wiki: Weekly Log updated with usability test findings, decisions and next steps from Presentation 3 | this wiki |
 | 30 Nov | Arda | Wiki update: Weekly Log and Contributions for the week, new Survey Results page with both surveys | this wiki |
 | 29 Nov | Ibrahim | Prototype v4.5: one-command setup, guest mode, clearer onboarding, tests | commit `8e596dd` (`Working-PC-prototype`) |
 | 29 Nov | Ibrahim | Repository docs: contributing guidelines, code of conduct, GPL v3 licence, security policy, issue templates | commits `3bfa1ad` to `6b7b10a` (`main`) |
