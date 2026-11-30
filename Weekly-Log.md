@@ -123,6 +123,7 @@ One entry per week, newest first. Updated from the repository and the group chat
 - Group chat created (20 Oct) and a shared Google Doc for ideas (Belal)
 - Group meeting at Lumis on 24 Oct
 - Presentation 1 preparation: test questions run on different AI models and compared (Belal, Ibrahim); slide deck put together (Rafay)
+- Safety / guardrails evaluation for Presentation 1: ChatGPT and Gemini tested with harmful and benign-but-sensitive prompts, scored 0–2 for refusal quality, with screenshots for the slides (Arda)
 
 **Decisions**
 - Everyone writes their part in the shared doc, then the slides are combined into one deck
