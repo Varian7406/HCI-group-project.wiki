@@ -99,3 +99,31 @@ One entry per week, newest first. Updated from the repository and the group chat
 **Decisions**
 - Three conditions: A manual, B overlay, C explanatory overlay
 - Screen-only simulation, no real headset or machine
+
+---
+
+## Week of 26 October
+
+**Done and by whom**
+- Script document for Presentation 1 shared with the group (Belal)
+- Presentation 1 given on 27 Oct; grades released on 29 Oct
+- Went through the 18 group project briefs and wrote down ideas (Ibrahim)
+- Discussed project options (Project 3 "navigating without sight" and Project 11) after the lectures
+- First GitHub repository created (Belal)
+- Tongheng joined the group (29 Oct)
+
+**Decisions**
+- Pick a project that everyone agrees on; final choice made the following week (Project 11)
+
+---
+
+## Week of 19 October
+
+**Done and by whom**
+- Group chat created (20 Oct) and a shared Google Doc for ideas (Belal)
+- Group meeting at Lumis on 24 Oct
+- Presentation 1 preparation: test questions run on different AI models and compared (Belal, Ibrahim); slide deck put together (Rafay)
+
+**Decisions**
+- Everyone writes their part in the shared doc, then the slides are combined into one deck
+
