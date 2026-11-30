@@ -6,9 +6,29 @@ One entry per week, newest first. Updated from the repository and the group chat
 
 ## Week of 30 November
 
-**Planned**
-- Presentation 3 on Tue 1 Dec: survey results (2–3 slides), 3-minute live demo of the prototype, next steps
-- Rehearsal at uni before the presentation
+**Done and by whom**
+- Usability tests with 12 participants using a think-aloud protocol: 6 on the main PC-servicing build, 6 on Georgi's build
+- Presentation 3 slides finished at uni: demo screenshots of both prototypes, user test feedback, survey results, next steps (Belal, Ibrahim, Tongheng)
+- Speaker notes for every slide, including possible questions and answers (Ibrahim)
+- Survey 2 results and slide text added to the presentation and to [[Survey Results]] (Arda)
+- Rehearsal at uni on 30 Nov and 1 Dec
+
+**Findings from the usability tests**
+- Main build: misaligned click areas and weak hover feedback caused unintended errors
+- Novices did not understand terms like "PCI", the audio was unclear, and the fixed step order felt too strict
+- Text too small and low contrast; condition A felt less intuitive than condition C
+- Georgi's build: the fast-rising pressure gauge was stressful, but pausing the timer for 5 seconds with a side pop-up helped people recover
+
+**Decisions**
+- Merge both prototypes into one build: add Georgi's 5-second recovery pop-ups and gauge pacing to the main Python-logged engine
+- Fix click areas in all conditions, bigger fonts with a high-contrast option, plain-language labels instead of jargon, final reassembly checks
+- Mobile support is optional and secondary, to avoid scope creep
+
+**Next actions**
+- Presentation 3 on Tue 1 Dec
+- Merge forks (Tongheng looking into it), check the build on the Ubuntu lab machines
+- Freeze the build, then run the within-subject study with 5–10 participants
+- Keep the wiki and documentation up to date; AI use page last
 
 ---
 
