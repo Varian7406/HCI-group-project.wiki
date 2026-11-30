@@ -32,6 +32,7 @@ What each member has done. A summary by member first, then the full list with ev
 - Shared presentation notes; looking into merging the forks and mobile support
 
 **Arda – Documentation Lead**
+- Safety / guardrails evaluation for Presentation 1 (ChatGPT vs Gemini)
 - Analysis and written report of the first survey
 - Analysis of the second survey (59 valid responses): written report and text for the Presentation 3 slides
 - Background research on existing studies for Presentation 2 (slide 4)
@@ -78,6 +79,7 @@ What each member has done. A summary by member first, then the full list with ev
 | 9 Nov | Belal | Presentation 2 slide deck | Google Slides |
 | 7–8 Nov | Georgi | Created and ran the first survey (3 responses) | Google Form |
 | 3–4 Nov | Ibrahim | Draft scaffold, organised roles | group chat |
+| 25 Oct | Arda | Safety / guardrails evaluation for Presentation 1: ChatGPT vs Gemini on harmful and benign prompts, scored 0–2, screenshots for the slides | Presentation 1 slides |
 | 25 Oct | Rafay | Presentation 1 slide deck (PowerPoint) | SharePoint link in group chat |
 
 *Work done outside the repository (slides, research, testing) may be missing. Everyone, feel free to add your own rows.*
