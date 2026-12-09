@@ -4,6 +4,28 @@ One entry per week, newest first. Updated from the repository and the group chat
 
 ---
 
+## Week of 7 December
+
+**Done and by whom**
+- Voice guidance, red arrows pointing at the target part and pronunciation fixes (e.g. "PCIe" read letter by letter) added to Georgi's build, branch `georgi-edit-final-audio-arrows` (Belal)
+- Final presentation slide deck created and the final presentation and submission instructions shared with the group (Belal)
+- Large update of the 3D build: many bug fixes, parts aligned, better highlights, colour-blind mode, working gauge, 360° view (Georgi)
+- Report updated: overview table of every test (type, what it measured, design stage, link to theory, participants), as the submission instructions ask; gauge description corrected (Arda)
+- `AI_USE.md` drafted with each member's AI use (Arda)
+
+**Decisions and open questions**
+- Georgi's branch is close to the final version; Ibrahim will fork it for the final submission
+- Open: should the red arrows also appear in condition A (Ibrahim prefers A without them)?
+- Open: is the scripted static hazard kept in the final build? This changes the research question and the report
+
+**Next actions**
+- Main study sessions with 8–10 participants, then log analysis
+- Slides due Mon 14 Dec 23:59; talk on Tue 15 Dec (2–3 min recorded demo plus 3–4 min slides)
+- Report finished in the group by Wed 16 Dec; final ZIP (code with README, demo video, report PDF) by Fri 18 Dec 23:59
+- Rafay and Tongheng add their AI use to `AI_USE.md`
+
+---
+
 ## Week of 30 November
 
 **Done and by whom**
@@ -17,10 +39,10 @@ One entry per week, newest first. Updated from the repository and the group chat
 - Main build: misaligned click areas and weak hover feedback caused unintended errors
 - Novices did not understand terms like "PCI", the audio was unclear, and the fixed step order felt too strict
 - Text too small and low contrast; condition A felt less intuitive than condition C
-- Georgi's build: the fast-rising pressure gauge was stressful, but pausing the timer for 5 seconds with a side pop-up helped people recover
+- Georgi's build: the fast-rising temperature gauge was stressful for some participants; the vent key (G) has a 5-second cooldown so it cannot just be spammed
 
 **Decisions**
-- Merge both prototypes into one build: add Georgi's 5-second recovery pop-ups and gauge pacing to the main Python-logged engine
+- Merge both prototypes into one build, including Georgi's temperature gauge and its pacing
 - Fix click areas in all conditions, bigger fonts with a high-contrast option, plain-language labels instead of jargon, final reassembly checks
 - Mobile support is optional and secondary, to avoid scope creep
 
@@ -29,6 +51,13 @@ One entry per week, newest first. Updated from the repository and the group chat
 - Merge forks (Tongheng looking into it), check the build on the Ubuntu lab machines
 - Freeze the build, then run the within-subject study with 5–10 participants
 - Keep the wiki and documentation up to date; AI use page last
+
+**Later in the week (2–6 Dec)**
+- Coursework 3 and 4 grades received: 69 and 85, with feedback (shared by Rafay)
+- Google Form for the main study (Rafay); Usability Study Pack with information sheet, consent form, SUS, NASA-TLX and session checklist (Belal, Rafay)
+- First full draft of the 12-page report: sections 1–5 and 7 written, evaluation left for after the study (Arda); review of the Study Pack with a list of corrections (Arda)
+- Georgi's build running on Belal's Mac after installing the requirements one by one (Belal, Ibrahim)
+- Branch `feature/voice-guidance-target-arrow`: spoken instructions and target arrow in every condition, scripted static hazard switched off (Belal)
 
 ---
 
