@@ -55,8 +55,8 @@ What each member has done. A summary by member first, then the full list with ev
 | 7 Dec | Belal | Voice guidance, red component pointers, pronunciation fixes on Georgi's build | commit `60028dc` (`georgi-edit-final-audio-arrows`) |
 | 5–6 Dec | Belal | Spoken instructions and target arrow in every condition, static hazard switched off | commits `bdf21e4` to `3520f74` (`feature/voice-guidance-target-arrow`) |
 | 4 Dec | Arda | First full draft of the 12-page report (sections 1–5 and 7); review of the Study Pack with corrections | report draft in group chat |
-| 2–4 Dec | Belal, Rafay | Usability Study Pack: information sheet, consent form, SUS, NASA-TLX, session checklist | Google Docs |
-| 2 Dec | Rafay | Google Form for the main study | Google Form |
+| 2 Dec | Rafay | Google Form for the main study: condition order, consent check, NASA-TLX, SUS, interview questions | Google Form |
+| 1 Dec | Belal, Rafay | Usability Study Pack: information sheet, consent form, SUS, NASA-TLX, session checklist (shared by Rafay) | Google Docs |
 | 30 Nov | Ibrahim | Speaker notes for all Presentation 3 slides, with possible questions and answers | Google Slides |
 | 30 Nov | Belal | Screenshots of both prototypes added to the Presentation 3 slides | Google Slides |
 | 30 Nov | Tongheng | Shared notes for the presentation; looking into merging the forks and mobile support | group chat |
