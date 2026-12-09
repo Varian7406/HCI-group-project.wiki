@@ -52,7 +52,7 @@ One entry per week, newest first. Updated from the repository and the group chat
 - Freeze the build, then run the within-subject study with 5–10 participants
 - Keep the wiki and documentation up to date; AI use page last
 
-**Later in the week (2–6 Dec)**
+**Later in the week (1–6 Dec)**
 - Coursework 3 and 4 grades received: 69 and 85, with feedback (shared by Rafay)
 - Google Form for the main study (Rafay); Usability Study Pack with information sheet, consent form, SUS, NASA-TLX and session checklist (Belal, Rafay)
 - First full draft of the 12-page report: sections 1–5 and 7 written, evaluation left for after the study (Arda); review of the Study Pack with a list of corrections (Arda)
