@@ -9,10 +9,12 @@ What each member has done. A summary by member first, then the full list with ev
 - Web server replacing Tkinter, 3D PC model and procedure generator, temperature gauge, fail condition, welcome page with condition selection
 - Conditions, participant code, offline loading, GPU and fan tasks, bolt functionality, data stored after each try
 - Merged prototype v4.5 into main
+- Large update of the 3D build: bug fixes, colour-blind mode, working gauge, 360° view
 
 **Rafay – Research Lead**
 - Created the second survey "PC Servicing Simulator" (62 responses)
 - Presentation 1 slide deck
+- Google Form for the main study; Usability Study Pack (with Belal)
 
 **Ibrahim – Design Lead**
 - Draft scaffold and merge of the two drafts, organised roles
@@ -25,6 +27,8 @@ What each member has done. A summary by member first, then the full list with ev
 - Presentation 2 and Presentation 3 slide decks
 - Short intro script and intro voiceover for the prototype
 - Screenshots of both prototypes for the Presentation 3 slides
+- Voice guidance, red arrow pointers and pronunciation fixes; final presentation slide deck
+- Usability Study Pack (with Rafay)
 
 **Tongheng – Evaluation Lead**
 - Survey results slide and speaker notes for Presentation 2
@@ -38,11 +42,21 @@ What each member has done. A summary by member first, then the full list with ev
 - Background research on existing studies for Presentation 2 (slide 4)
 - Research on existing PC repair simulators and guides
 - Created and maintains the wiki: Home, Weekly Log, Contributions and Survey Results pages
+- First full draft of the 12-page final report, including the overview of all tests
+- Review of the Usability Study Pack; `AI_USE.md` for the team
 
 ## Full list
 
 | Date | Member | What was done | Evidence |
 |---|---|---|---|
+| 9 Dec | Arda | Report: overview table of every test (type, measures, design stage, theory, participants), gauge description corrected; `AI_USE.md` drafted for the team; wiki updated | report draft, this wiki |
+| 9 Dec | Georgi | Bug fixes, aligned parts, better highlights, colour-blind mode, working gauge, 360° view | commit `b4db127` (`GeorgiEdit`) |
+| 8 Dec | Belal | Final presentation slide deck; shared the final submission instructions | Google Slides, group chat |
+| 7 Dec | Belal | Voice guidance, red component pointers, pronunciation fixes on Georgi's build | commit `60028dc` (`georgi-edit-final-audio-arrows`) |
+| 5–6 Dec | Belal | Spoken instructions and target arrow in every condition, static hazard switched off | commits `bdf21e4` to `3520f74` (`feature/voice-guidance-target-arrow`) |
+| 4 Dec | Arda | First full draft of the 12-page report (sections 1–5 and 7); review of the Study Pack with corrections | report draft in group chat |
+| 2–4 Dec | Belal, Rafay | Usability Study Pack: information sheet, consent form, SUS, NASA-TLX, session checklist | Google Docs |
+| 2 Dec | Rafay | Google Form for the main study | Google Form |
 | 30 Nov | Ibrahim | Speaker notes for all Presentation 3 slides, with possible questions and answers | Google Slides |
 | 30 Nov | Belal | Screenshots of both prototypes added to the Presentation 3 slides | Google Slides |
 | 30 Nov | Tongheng | Shared notes for the presentation; looking into merging the forks and mobile support | group chat |
