@@ -4,38 +4,49 @@ What each member has done. A summary by member first, then the full list with ev
 
 ## Summary by member
 
-**Georgi – Project Manager**
-- Created and ran the first survey
-- Web server replacing Tkinter, 3D PC model and procedure generator, temperature gauge, fail condition, welcome page with condition selection
-- Conditions, participant code, offline loading, GPU and fan tasks, bolt functionality, data stored after each try
-- Merged prototype v4.5 into main
-- Large update of the 3D build: bug fixes, colour-blind mode, working gauge, 360° view
-
-**Rafay – Research Lead**
-- Created the second survey "PC Servicing Simulator" (62 responses)
-- Presentation 1 slide deck
-- Google Form for the main study; Usability Study Pack (with Belal)
-
 **Ibrahim – Design Lead**
+- Came up with the project: chose the brief, designed the first version (the training panel) and developed it into the current build
 - Draft scaffold and merge of the two drafts, organised roles
-- First web version, full prototype (RAM, GPU, fan), v2 realistic PC scene, v4.5 with one-command setup and guest mode
-- README with AI disclosure; contributing guidelines, code of conduct, licence, security policy, issue templates
+- Initial code, first web version, full prototype (RAM, GPU, fan), v2 realistic PC scene, v4.5 with one-command setup and guest mode
+- Made all code changes up to the final build: merged the 3D scene, expanded procedures, session setup modes, accessibility, export, packaging and CI, and the final clean-up of `main`
+- README with AI disclosure; contributing guidelines, code of conduct, licence, security policy, issue templates; changelog
 - Cleaned the second survey's responses and locked the form
 - Speaker notes for Presentation 3, with possible questions and answers
 
-**Belal – Implementation Lead**
-- Presentation 2 and Presentation 3 slide decks
-- Short intro script and intro voiceover for the prototype
-- Screenshots of both prototypes for the Presentation 3 slides
-- Voice guidance, red arrow pointers and pronunciation fixes; final presentation slide deck
-- Usability Study Pack (with Rafay)
+**Georgi – Project Manager**
+- Built the 3D PC model and scene (model, lighting, environment, bolts, pins, 360° view)
+- Created and ran the first survey
+- Web server replacing Tkinter, procedure generator, temperature gauge, fail condition, welcome page with condition selection
+- Conditions, participant code, offline loading, GPU and fan tasks, data stored after each try
+- Merged prototype v4.5 into main
+- Bug fixes, colour-blind mode, working gauge
+
+**Ibrahim and Georgi (joint)**
+- The only two members who worked on the code, sharing it
+- Brainstormed ideas together, fixed each other's bugs and told each other what to fix
+- Shared prompts over WhatsApp so each could use a different AI session and work around the 5-hour usage limits
 
 **Tongheng – Evaluation Lead**
+- Wrote the install script and made the other installation types (the idea came from Ibrahim)
+- Tested the code at almost every stage and reported bugs
 - Survey results slide and speaker notes for Presentation 2
-- Tested the web app on different branches and reported a bug
-- Shared presentation notes; looking into merging the forks and mobile support
+- Shared presentation notes; looked into merging the forks and mobile support
+
+**Belal – Implementation Lead**
+- Presentation 2 and Presentation 3 slide decks; final presentation slide deck
+- Helped write the script and made the intro voiceover with ElevenLabs
+- Voice guidance, red arrow pointers and pronunciation fixes
+- Screenshots of both prototypes for the Presentation 3 slides
+- Usability Study Pack (with Rafay)
+
+**Rafay – Research Lead**
+- Created the second survey "PC Servicing Simulator" (62 responses) and the final main-study survey (Google Form)
+- Helped with the survey data for the presentations
+- Presentation 1 slide deck
+- Usability Study Pack (with Belal)
 
 **Arda – Documentation Lead**
+- In charge of the wiki and the final report
 - Safety / guardrails evaluation for Presentation 1 (ChatGPT vs Gemini)
 - Analysis and written report of the first survey
 - Analysis of the second survey (59 valid responses): written report and text for the Presentation 3 slides
@@ -49,6 +60,8 @@ What each member has done. A summary by member first, then the full list with ev
 
 | Date | Member | What was done | Evidence |
 |---|---|---|---|
+| 13 Dec | Ibrahim | Final build (v5.0): merged the two latest rounds of work (3D scene, expanded procedures, session setup modes, accessibility, export, packaging, CI), final hands-on test and fixes, cleaned `main` to a single copy of the project, wrote the changelog | commit `0dc7b3c` (`main`), `changelog.md` |
+| Dec | Tongheng | Install script and the other installation types (`install.sh`, `run_windows.bat`, `install.exe`, `run.command`); tested the final build | files in `main` |
 | 9 Dec | Arda | Report: overview table of every test (type, measures, design stage, theory, participants), gauge description corrected; `AI_USE.md` drafted for the team; wiki updated | report draft, this wiki |
 | 9 Dec | Georgi | Bug fixes, aligned parts, better highlights, colour-blind mode, working gauge, 360° view | commit `b4db127` (`GeorgiEdit`) |
 | 8 Dec | Belal | Final presentation slide deck; shared the final submission instructions | Google Slides, group chat |
@@ -92,7 +105,7 @@ What each member has done. A summary by member first, then the full list with ev
 | 10–11 Nov | Ibrahim | Initial code and merge of the two drafts | commits `bdee8fd`, `b78e58d` |
 | 9 Nov | Belal | Presentation 2 slide deck | Google Slides |
 | 7–8 Nov | Georgi | Created and ran the first survey (3 responses) | Google Form |
-| 3–4 Nov | Ibrahim | Draft scaffold, organised roles | group chat |
+| 3–4 Nov | Ibrahim | Draft scaffold, organised roles, chose the project brief | group chat |
 | 25 Oct | Arda | Safety / guardrails evaluation for Presentation 1: ChatGPT vs Gemini on harmful and benign prompts, scored 0–2, screenshots for the slides | Presentation 1 slides |
 | 25 Oct | Rafay | Presentation 1 slide deck (PowerPoint) | SharePoint link in group chat |
 
