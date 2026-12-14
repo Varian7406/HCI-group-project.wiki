@@ -55,11 +55,15 @@ What each member has done. A summary by member first, then the full list with ev
 - Created and maintains the wiki: Home, Weekly Log, Contributions and Survey Results pages
 - First full draft of the 12-page final report, including the overview of all tests
 - Review of the Usability Study Pack; `AI_USE.md` for the team
+- Analysis of the main-study data and the finished final report (evaluation, results, discussion, limitations)
 
 ## Full list
 
 | Date | Member | What was done | Evidence |
 |---|---|---|---|
+| 15 Dec | Arda | Final report finished: analysis of the main-study data (SUS, NASA-TLX, preferences, hazard), two charts, discussion against the acceptance criteria, implementation section updated to the final build | Final report PDF |
+| 14 Dec | Ibrahim | Speaker notes, recorded demo video, slides submitted | Google Slides, demo video |
+| 14 Dec | Rafay | Final presentation slides; end-of-testing survey form | Google Slides, Google Form |
 | 14 Dec | Belal | Changed the interface of the project to make it more alive and more life rather than just plain white background. It isn't implemented in the final version. | git commit -m "Add complete UI alive workshop project" |
 | 13 Dec | Ibrahim | Final build (v5.0): merged the two latest rounds of work (3D scene, expanded procedures, session setup modes, accessibility, export, packaging, CI), final hands-on test and fixes, cleaned `main` to a single copy of the project, wrote the changelog | commit `0dc7b3c` (`main`), `changelog.md` |
 | Dec | Tongheng | Install script and the other installation types (`install.sh`, `run_windows.bat`, `install.exe`, `run.command`); tested the final build | files in `main` |
