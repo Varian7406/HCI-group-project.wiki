@@ -28,7 +28,7 @@ The module allows AI tools as long as their use is declared. This page lists whi
 | Belal | DeepSeek | Comparing the project ideas and possible technologies at the start | Discussed and decided by the team |
 | Belal | ElevenLabs | Synthetic voice for the intro voiceover and the spoken guidance (voice "Nicole") | Audio listened to and re-generated where pronunciation was wrong (e.g. "PCIe") |
 | Arda | Claude | Arda analysed and checked the survey results, the sources and the repository content; Claude helped write and edit the survey reports, research summaries, the report draft and the wiki pages | Numbers checked by Arda against the survey data and the repository; text reviewed and edited by Arda |
-| Rafay | Claude | Help with the survey design (questions and wording) | Questions reviewed and edited by Rafay; the team discussed the final surveys before they were sent out |
+| Rafay | Gemini | Help with the surveys | Questions reviewed and edited by Rafay; the team discussed the final surveys before they were sent out |
 | Tongheng | None | No AI tools were used | n/a |
 
 Tongheng reported using no AI tools for the install script, the testing or the presentation material.
