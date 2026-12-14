@@ -60,7 +60,7 @@ What each member has done. A summary by member first, then the full list with ev
 
 | Date | Member | What was done | Evidence |
 |---|---|---|---|
-| 14 Dec | Belal | Changed the interface of the project to make it more alive and more life rather than just plain white background. | git commit -m "Add complete UI alive workshop project" |
+| 14 Dec | Belal | Changed the interface of the project to make it more alive and more life rather than just plain white background. It isn't implemented in the final version. | git commit -m "Add complete UI alive workshop project" |
 | 13 Dec | Ibrahim | Final build (v5.0): merged the two latest rounds of work (3D scene, expanded procedures, session setup modes, accessibility, export, packaging, CI), final hands-on test and fixes, cleaned `main` to a single copy of the project, wrote the changelog | commit `0dc7b3c` (`main`), `changelog.md` |
 | Dec | Tongheng | Install script and the other installation types (`install.sh`, `run_windows.bat`, `install.exe`, `run.command`); tested the final build | files in `main` |
 | 9 Dec | Arda | Report: overview table of every test (type, measures, design stage, theory, participants), gauge description corrected; `AI_USE.md` drafted for the team; wiki updated | report draft, this wiki |
