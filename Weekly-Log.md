@@ -1,11 +1,19 @@
-## Week of 14 December (in progress)
+## Week of 14 December
 
-**Planned**
-- Main study (user testing) all day on Mon 14 Dec, in pairs, with A/B/C in varied order; CSV logs backed up straight away
-- Log analysis in the evening (Tongheng, Arda); `validate_logs.py` first, then `analyse.py`
-- Final slides due Mon 14 Dec, 23:59; not started yet. Talk on Tue 15 Dec (2–3 min recorded demo plus 3–4 min slides)
-- Report finished in the group by Wed 16 Dec; final ZIP (code with README, demo video, report PDF) by Fri 18 Dec 23:59
-- Rafay and Tongheng add their AI use to `AI_USE.md`; tag the final release
+**Done and by whom**
+- Main study run on campus on Mon 14 Dec with the final build; each participant used A, B and C in a counterbalanced order and then filled in the end-of-testing survey (NASA-TLX, SUS, open questions). 15 responses in total (a few on 11–13 Dec); 4 removed as team test entries or non-serious answers, leaving 11 (team members at the session)
+- End-of-testing survey form (Rafay)
+- Final presentation slides (Rafay); speaker notes and the recorded 2–3 min demo video (Ibrahim); slides submitted on 14 Dec (Ibrahim)
+- Analysis of the study data: SUS mean 68.0 (median 60.0, range 42.5–97.5), raw NASA-TLX 4.7 out of 10, 5 of the 7 participants with a clear favourite chose an overlay condition, 3 of 11 said they missed the static hazard (Arda)
+- Final report finished: evaluation, results with charts, discussion against the acceptance criteria, limitations and future work; 11 pages (Arda)
+- "Alive" interface styling tried on a separate branch, not used in the final build (Belal)
+
+**Decisions**
+- SUS and NASA-TLX were filled in once per participant, so the report compares the conditions through preferences and the open answers, not through the questionnaire scores
+
+**Next actions**
+- Final presentation on Tue 15 Dec (demo video plus slides)
+- Tag the final release, add the anonymised logs and the final README; final ZIP (code, demo video, report PDF) by Fri 18 Dec 23:59 (Ibrahim, Tongheng)
 
 ---
 
